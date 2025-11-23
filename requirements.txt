@@ -1,0 +1,5 @@
+# requirements.txt – Python dependencies for CNC Airbrush Simulator
+# PySide6 is a free and open-source GUI framework (LGPL license)
+PySide6
+Pillow>=10.0
+numpy>=1.24
