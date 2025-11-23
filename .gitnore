@@ -1,0 +1,19 @@
+# --- Project-specific outputs ---
+output/
+screenshot of settings that work/
+
+# --- Python Virtual Environments (CRITICAL for large file count) ---
+# Folders used for isolated Python dependencies
+.venv
+venv/
+env/
+
+# --- Byte-compiled files ---
+# Files created by the Python interpreter
+__pycache__/
+*.py[cod]
+
+# --- Build/Packaging files ---
+build/
+dist/
+*.egg-info/
